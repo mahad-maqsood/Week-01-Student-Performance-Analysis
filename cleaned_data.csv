@@ -1,0 +1,121 @@
+Student ID,Student Name,Age,Gender,Attendance Percentage,Assignment Marks,Quiz Marks,Midterm Marks,Final Exam Marks,Study Hours Per Day,Total Marks,Performance Category
+1000,Talha Sheikh,18.0,Male,72.4,13.9,6.6,16.9,29.6,6.1,67.0,Average
+1001,Rabia Malik,23.0,Female,71.9,16.7,3.8,12.3,18.1,3.1,50.9,Average
+1002,Zainab Rehman,22.0,Female,65.7,10.2,4.7,11.4,21.6,1.9,47.9,Needs Improvement
+1003,Hamza Siddiqui,21.0,Male,80.9,16.8,6.0,21.3,23.7,3.8,67.8,Average
+1004,Saba Malik,21.0,Female,73.6,10.2,5.6,5.9,21.5,3.9,43.2,Needs Improvement
+1005,Mehwish Iqbal,24.0,Female,66.8,13.3,5.0,11.4,19.5,5.7,49.2,Needs Improvement
+1006,Ali Butt,18.0,Male,96.5,20.0,9.4,26.3,38.1,4.8,93.80000000000001,Excellent
+1007,Sidra Nawaz,22.0,Female,81.0,11.3,5.7,18.4,19.8,4.1,55.2,Average
+1008,Zainab Hussain,19.0,Female,72.0,12.1,6.8,18.0,33.6,5.8,70.5,Average
+1009,Sidra Malik,18.0,Female,79.6,17.3,8.1,23.8,31.3,1.6,80.5,Excellent
+1010,Saba Chaudhry,21.0,Female,97.2,19.2,8.2,25.0,34.1,2.5,86.5,Excellent
+1011,Iqra Shah,24.0,Female,70.8,10.6,4.6,8.0,17.4,2.0,40.599999999999994,Needs Improvement
+1012,Ali Shah,23.0,Male,73.6,14.3,4.6,16.7,18.5,2.9,54.099999999999994,Average
+1013,Saba Javed,23.0,Female,83.0,13.4,6.0,16.3,18.9,1.3,54.6,Average
+1014,Fatima Hussain,23.0,Female,99.5,19.5,8.1,28.5,38.6,4.5,94.7,Excellent
+1015,Ali Rehman,23.0,Male,75.5,11.9,5.4,13.2,17.5,3.1,48.0,Needs Improvement
+1016,Sana Qureshi,21.0,Female,72.7,10.2,4.0,13.8,17.7,1.1,45.7,Needs Improvement
+1017,Haris Sheikh,18.0,Male,94.9,16.6,5.7,19.8,25.0,1.9,67.1,Average
+1018,Rizwan Chaudhry,23.0,Male,81.2,12.4,7.9,22.6,27.8,4.0,70.7,Average
+1019,Shahzaib Qureshi,21.0,Male,65.3,13.3,6.6,20.1,24.6,4.8,64.6,Average
+1020,Nimra Raza,21.0,Female,98.2,14.2,7.7,19.3,23.8,6.7,65.0,Average
+1021,Hamza Shah,20.0,Male,78.8,12.7,8.4,14.0,28.3,8.0,63.400000000000006,Average
+1022,Shahzaib Iqbal,19.0,Male,79.2,16.7,6.1,21.0,20.1,4.2,63.9,Average
+1023,Saad Chaudhry,24.0,Male,80.3,13.4,5.3,17.9,13.6,1.9,50.199999999999996,Average
+1024,Nimra Butt,23.0,Female,59.2,9.4,5.0,10.3,16.4,0.5,41.1,Needs Improvement
+1025,Areeba Iqbal,22.0,Female,66.5,9.9,5.2,10.9,20.7,3.9,46.7,Needs Improvement
+1026,Kamran Rehman,20.0,Male,66.2,8.0,6.5,17.2,19.3,2.2,51.0,Average
+1027,Haris Mirza,23.0,Male,77.6,14.7,6.8,23.1,29.6,2.8,74.2,Average
+1028,Aleena Shah,21.0,Female,79.1,17.7,5.7,21.9,17.1,2.5,62.4,Average
+1029,Waleed Siddiqui,21.0,Male,83.6,15.6,8.1,20.7,23.5,3.3,67.9,Average
+1030,Amna Hussain,21.0,Female,85.6,15.2,6.6,20.3,25.5,5.2,67.6,Average
+1031,Bilal Hussain,19.0,Male,69.0,14.8,4.2,15.5,22.9,3.8,57.4,Average
+1032,Zainab Shah,18.0,Female,55.7,8.3,6.4,13.6,18.3,3.2,46.6,Needs Improvement
+1033,Omar Anwar,21.0,Male,75.4,12.4,8.1,15.5,17.4,1.8,53.4,Average
+1034,Kamran Mirza,24.0,Male,65.6,10.7,4.3,10.0,18.8,0.8,43.8,Needs Improvement
+1035,Rida Aslam,18.0,Female,93.8,18.7,7.1,30.0,33.1,2.7,88.9,Excellent
+1036,Omar Abbasi,24.0,Male,93.9,19.7,8.3,29.3,25.0,3.4,82.3,Excellent
+1037,Zainab Chaudhry,23.0,Female,90.4,18.9,8.3,27.5,24.8,6.3,79.5,Excellent
+1038,Mehwish Nawaz,19.0,Female,78.4,13.6,5.4,13.1,19.9,3.7,52.0,Average
+1039,Hira Mirza,22.0,Female,76.5,11.7,4.9,18.7,20.2,5.1,55.5,Average
+1040,Sana Farooq,19.0,Female,87.8,18.0,8.1,23.4,27.7,2.7,77.2,Excellent
+1041,Bushra Butt,23.0,Female,69.1,15.2,6.0,16.7,19.7,1.6,57.599999999999994,Average
+1042,Hammad Rehman,22.0,Male,75.6,11.8,4.8,20.6,23.0,2.0,60.2,Average
+1043,Shahzaib Mirza,20.0,Male,63.1,6.4,4.0,10.7,14.6,2.3,35.7,Needs Improvement
+1044,Talha Siddiqui,18.0,Male,100.0,20.0,10.0,29.9,32.4,6.9,92.3,Excellent
+1045,Areeba Farooq,24.0,Female,74.5,13.3,6.4,19.1,18.2,2.2,57.0,Average
+1046,Shahzaib Aslam,21.0,Male,77.7,15.2,5.4,16.9,16.6,4.8,54.1,Average
+1047,Hassan Butt,24.0,Male,68.4,10.2,4.8,8.7,18.3,2.1,42.0,Needs Improvement
+1048,Zain Farooq,22.0,Male,83.7,19.0,8.2,21.8,32.5,5.0,81.5,Excellent
+1049,Naveed Butt,23.0,Male,86.0,15.3,5.4,18.1,23.8,4.1,62.60000000000001,Average
+1050,Ali Qureshi,23.0,Male,61.0,12.8,5.7,12.0,10.8,3.2,41.3,Needs Improvement
+1051,Fahad Shah,19.0,Male,67.9,16.1,5.7,21.4,15.6,3.4,58.800000000000004,Average
+1052,Bushra Aslam,20.0,Female,62.7,11.1,6.9,19.3,15.7,2.5,53.0,Average
+1053,Amna Javed,21.0,Female,64.9,12.9,6.5,22.5,22.3,4.2,64.2,Average
+1054,Bushra Siddiqui,21.0,Female,81.7,16.2,9.4,23.1,27.6,2.8,76.30000000000001,Excellent
+1055,Ahmed Aslam,18.0,Male,58.6,5.8,1.5,8.1,6.0,1.5,21.4,Needs Improvement
+1056,Mahnoor Raza,21.0,Female,68.1,8.2,5.4,13.5,16.0,1.5,43.1,Needs Improvement
+1057,Junaid Chaudhry,19.0,Male,81.6,16.0,7.1,19.9,28.7,3.8,71.7,Average
+1058,Hafsa Malik,23.0,Female,95.5,17.0,7.6,21.0,28.7,6.0,74.3,Average
+1059,Noor Qureshi,22.0,Female,85.5,15.8,6.4,18.6,19.5,3.8,60.300000000000004,Average
+1060,Sana Hussain,24.0,Female,64.2,4.7,5.0,10.7,15.0,3.3,35.4,Needs Improvement
+1061,Daniyal Javed,23.0,Male,91.4,14.4,7.0,17.2,21.3,4.0,59.89999999999999,Average
+1062,Kamran Butt,20.0,Male,97.6,18.1,8.4,28.5,38.8,5.6,93.8,Excellent
+1063,Hira Aslam,24.0,Female,62.3,8.6,4.4,11.9,15.8,3.9,40.7,Needs Improvement
+1064,Daniyal Rehman,20.0,Male,77.9,15.8,6.3,24.9,25.4,2.8,72.4,Average
+1065,Zain Sheikh,20.0,Male,70.8,14.5,6.5,21.6,30.5,5.3,73.1,Average
+1066,Haris Rehman,24.0,Male,73.5,13.9,6.5,18.6,21.7,4.2,60.7,Average
+1067,Zain Nawaz,20.0,Male,75.6,13.7,4.8,18.6,30.5,6.0,67.6,Average
+1068,Saad Javed,18.0,Male,82.1,14.0,4.8,17.6,21.7,3.8,58.10000000000001,Average
+1069,Imran Sheikh,21.0,Male,93.2,13.9,7.7,20.0,21.9,1.5,63.5,Average
+1070,Zainab Raza,23.0,Female,65.7,13.9,5.2,13.0,20.7,1.3,52.8,Average
+1071,Bushra Hussain,19.0,Female,100.0,20.0,8.0,29.2,34.8,6.1,92.0,Excellent
+1072,Ayesha Farooq,21.0,Female,87.9,20.0,10.0,25.1,32.7,6.3,87.80000000000001,Excellent
+1073,Shahzaib Raza,18.0,Male,83.6,16.0,7.1,16.1,26.6,3.2,65.80000000000001,Average
+1074,Laiba Qureshi,22.0,Female,87.8,18.5,7.7,25.3,33.1,2.9,84.6,Excellent
+1075,Ahmed Sheikh,21.0,Male,75.5,20.0,6.9,24.0,27.6,5.8,78.5,Excellent
+1076,Saad Abbasi,20.0,Male,84.9,14.3,7.4,13.8,27.6,1.7,63.1,Average
+1077,Usman Anwar,19.0,Male,67.3,10.9,5.4,13.8,22.2,2.1,52.3,Average
+1078,Junaid Malik,21.0,Male,77.8,13.8,9.1,22.5,30.7,4.5,76.1,Excellent
+1079,Aleena Rehman,22.0,Female,63.6,9.3,5.3,16.6,19.4,2.9,50.6,Average
+1080,Hamza Farooq,24.0,Male,80.5,14.2,8.0,24.5,33.1,3.5,79.80000000000001,Excellent
+1081,Anum Javed,21.0,Female,71.6,9.0,4.6,13.0,9.6,3.2,36.2,Needs Improvement
+1082,Ali Iqbal,19.0,Male,83.9,16.5,8.4,19.7,27.3,4.0,71.89999999999999,Average
+1083,Zainab Iqbal,23.0,Female,86.0,16.8,8.1,18.4,24.5,5.8,67.8,Average
+1084,Waleed Raza,22.0,Male,89.3,17.5,9.2,24.0,30.4,3.6,81.1,Excellent
+1085,Hamza Mirza,22.0,Male,95.7,16.2,7.7,24.3,28.2,4.5,76.4,Excellent
+1086,Areeba Malik,18.0,Female,79.4,17.0,6.7,23.5,25.3,0.5,72.5,Average
+1087,Maryam Khan,20.0,Female,72.6,16.8,6.7,23.1,32.8,3.4,79.4,Excellent
+1088,Shahzaib Sheikh,23.0,Male,70.1,8.3,4.4,9.5,11.7,2.2,33.900000000000006,Needs Improvement
+1089,Nimra Chaudhry,23.0,Female,69.0,10.2,6.5,10.8,19.5,1.5,47.0,Needs Improvement
+1090,Ahmed Butt,21.0,Male,73.0,10.5,3.8,10.5,13.5,2.1,38.3,Needs Improvement
+1091,Noor Abbasi,23.0,Female,75.4,12.5,5.1,15.8,19.7,3.0,53.10000000000001,Average
+1092,Rabia Sheikh,23.0,Female,92.6,17.2,9.6,26.1,34.7,5.0,87.6,Excellent
+1093,Fahad Akhtar,20.0,Male,78.5,13.3,5.9,15.5,23.6,1.4,58.300000000000004,Average
+1094,Mahnoor Abbasi,24.0,Female,86.6,13.1,6.6,16.7,24.7,3.5,61.099999999999994,Average
+1095,Saad Farooq,20.0,Male,82.8,9.3,2.8,12.0,23.0,2.7,47.1,Needs Improvement
+1096,Hamza Chaudhry,19.0,Male,77.2,13.9,5.4,15.6,23.4,3.0,58.3,Average
+1097,Kamran Aslam,22.0,Male,75.3,10.0,5.0,16.8,22.6,5.1,54.400000000000006,Average
+1098,Kamran Farooq,22.0,Male,83.5,15.9,4.1,16.2,18.1,4.4,54.300000000000004,Average
+1099,Amna Butt,18.0,Female,80.8,19.3,7.0,23.2,28.9,5.6,78.4,Excellent
+1100,Usman Chaudhry,23.0,Male,88.0,16.5,7.1,23.2,32.5,3.3,79.3,Excellent
+1101,Asad Mirza,19.0,Male,78.8,15.0,6.4,15.5,27.0,2.4,63.9,Average
+1102,Rida Akhtar,23.0,Female,62.5,3.1,4.1,6.9,10.9,3.1,25.0,Needs Improvement
+1103,Kamran Raza,18.0,Male,75.6,13.0,6.7,23.5,28.5,3.9,71.7,Average
+1104,Mehwish Khan,23.0,Female,68.3,13.6,5.5,15.0,25.2,3.8,59.3,Average
+1105,Faisal Anwar,23.0,Male,61.2,10.6,5.6,10.1,24.7,1.8,51.0,Average
+1106,Mahnoor Sheikh,23.0,Female,82.1,19.4,9.4,19.2,32.5,3.6,80.5,Excellent
+1107,Komal Rehman,22.0,Female,61.2,12.4,2.9,10.3,11.5,3.9,37.1,Needs Improvement
+1108,Ayesha Anwar,21.0,Female,84.1,14.8,7.1,22.5,30.3,7.5,74.7,Average
+1109,Omar Butt,22.0,Male,100.0,17.9,9.6,25.8,23.4,6.5,76.69999999999999,Excellent
+1110,Naveed Akhtar,19.0,Male,70.0,8.9,3.4,12.9,13.5,2.1,38.7,Needs Improvement
+1111,Mehwish Siddiqui,23.0,Female,80.3,20.0,8.5,15.5,16.3,3.0,60.3,Average
+1112,Bilal Siddiqui,21.0,Male,76.0,10.2,5.6,16.7,13.9,1.2,46.4,Needs Improvement
+1113,Zara Hussain,21.0,Female,78.5,15.6,7.6,23.9,27.1,2.6,74.19999999999999,Average
+1114,Rizwan Rehman,21.0,Male,73.4,16.2,4.9,13.4,22.8,4.0,57.3,Average
+1115,Zara Anwar,21.0,Female,91.0,15.5,8.6,23.6,27.9,5.4,75.6,Excellent
+1116,Khadija Hussain,18.0,Female,86.3,13.4,7.0,18.5,24.0,2.3,62.9,Average
+1117,Junaid Iqbal,18.0,Male,74.2,12.6,5.0,14.6,26.9,2.5,59.1,Average
+1118,Imran Javed,19.0,Male,77.9,10.5,3.7,13.3,16.4,0.5,43.9,Needs Improvement
+1119,Rida Hussain,18.0,Female,71.0,15.5,7.0,21.9,31.4,3.2,75.8,Excellent
